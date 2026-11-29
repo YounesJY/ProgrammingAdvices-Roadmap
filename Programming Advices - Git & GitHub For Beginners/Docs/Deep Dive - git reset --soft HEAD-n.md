@@ -82,7 +82,7 @@ Git does not replay the creation and deletion. **<mark>It just <u>looks at the f
 
 ---
 
-## 5. Is There Anything You Weren't Aware Of? (The Reflog & Commit IDs)
+## 5. Is There Anything You Weren't Aware Of? ~~~~(The Reflog & Commit IDs)
 
 Yes. Two critical things:
 
