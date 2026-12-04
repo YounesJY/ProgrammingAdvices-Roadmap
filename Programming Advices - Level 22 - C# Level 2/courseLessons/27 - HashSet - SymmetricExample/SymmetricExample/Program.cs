@@ -14,6 +14,7 @@ class Program
         Console.WriteLine("Symmetric difference of sets:");
         foreach (int item in set1)
             Console.WriteLine(item);
+        SortedDictionary<string, int> sortedDict = new SortedDictionary<string, int>();
 
         Console.ReadKey();
     }
